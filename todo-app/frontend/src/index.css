@@ -1,0 +1,58 @@
+/**
+ * ============================================
+ * ESTILOS GLOBAIS - Tailwind CSS
+ * ============================================
+ * 
+ * Este ficheiro importa as diretivas do Tailwind CSS
+ * e define estilos globais personalizados.
+ */
+
+/* Diretivas do Tailwind CSS */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Estilos base personalizados */
+@layer base {
+  body {
+    @apply bg-gradient-to-br from-blue-50 to-indigo-100 min-h-screen;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+/* Componentes personalizados */
+@layer components {
+  /* Botão primário */
+  .btn-primary {
+    @apply bg-blue-600 hover:bg-blue-700 text-white font-medium py-2 px-4 rounded-lg
+           transition-all duration-200 ease-in-out transform hover:scale-105
+           focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2;
+  }
+
+  /* Botão de perigo (eliminar) */
+  .btn-danger {
+    @apply bg-red-500 hover:bg-red-600 text-white font-medium py-2 px-4 rounded-lg
+           transition-all duration-200 ease-in-out
+           focus:outline-none focus:ring-2 focus:ring-red-500 focus:ring-offset-2;
+  }
+
+  /* Input de texto */
+  .input-field {
+    @apply w-full px-4 py-3 border border-gray-300 rounded-lg
+           focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent
+           transition-all duration-200 placeholder-gray-400;
+  }
+
+  /* Card container */
+  .card {
+    @apply bg-white rounded-xl shadow-lg p-6;
+  }
+}
+
+/* Utilitários personalizados */
+@layer utilities {
+  /* Efeito de riscar texto para tarefas concluídas */
+  .task-completed {
+    @apply line-through text-gray-400;
+  }
+}
